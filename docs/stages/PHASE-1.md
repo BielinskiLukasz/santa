@@ -16,15 +16,15 @@
 
 ## 2. Zadania
 
-- [ ] Typy: `Participant`, `Rule`, `Draw`, `EventState` (tylko dane, bez React)
-- [ ] `forbiddenFromPairs` (dwa zakazy na parę), `forbiddenFromLastYear` (jednostronnie)
-- [ ] `buildGraph`, `hasPerfectMatching` (algorytm Kuhna)
-- [ ] `validateSetup` z listą problemów (identyfikatory osób do strefy admina)
-- [ ] `validCandidates`, `drawFor` (równomiernie spośród poprawnych, idempotentne)
-- [ ] `validateBudget`: liczba całkowita w skonfigurowanym zakresie, bez przeliczania i zaokrąglania
-- [ ] `undoLastDraw`: usuwa ostatni przydział, zwalnia odbiorcę i umożliwia ponowne losowanie
-- [ ] RNG: wersja `crypto.getRandomValues` z odrzucaniem oraz wersja ziarnista do testów
-- [ ] Walidacja danych wejściowych: 7–12 uczestników w wydarzeniu, duplikaty zwierząt, zakaz "do siebie", pusta lista
+- [x] Typy: `Participant`, `Rule`, `Draw`, `EventState` (tylko dane, bez React)
+- [x] `forbiddenFromPairs` (dwa zakazy na parę), `forbiddenFromLastYear` (jednostronnie)
+- [x] `buildGraph`, `hasPerfectMatching` (algorytm Kuhna)
+- [x] `validateSetup` z listą problemów (identyfikatory osób do strefy admina)
+- [x] `validCandidates`, `drawFor` (równomiernie spośród poprawnych, idempotentne)
+- [x] `validateBudget`: liczba całkowita w skonfigurowanym zakresie, bez przeliczania i zaokrąglania
+- [x] `undoLastDraw`: usuwa ostatni przydział, zwalnia odbiorcę i umożliwia ponowne losowanie
+- [x] RNG: wersja `crypto.getRandomValues` z odrzucaniem oraz wersja ziarnista do testów
+- [x] Walidacja danych wejściowych: 7–12 uczestników w wydarzeniu, duplikaty zwierząt, zakaz "do siebie", pusta lista
 
 ## 3. Testy
 
@@ -39,9 +39,9 @@
 | Liczba uczestników | Wydarzenie: 7–12; 2 i 3 osoby wyłącznie w defensywnych testach algorytmów |
 
 ## 4. Kryteria akceptacji
-- [ ] Brak ślepych uliczek i złamanych zakazów w symulacjach
-- [ ] Silnik nie importuje Reacta ani DOM
-- [ ] Pokrycie testami kluczowych funkcji, CI zielone
+- [x] Brak ślepych uliczek i złamanych zakazów w symulacjach
+- [x] Silnik nie importuje Reacta ani DOM
+- [x] Pokrycie testami kluczowych funkcji, CI zielone
 
 ## 5. Ryzyka
 | Ryzyko | Postępowanie |
