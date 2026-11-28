@@ -340,7 +340,7 @@ export const Scene = memo(function Scene({
         <g
           key={layerIndex}
           className="snow-layer"
-          style={{ animationDuration: layer.duration, animationDelay: `${-layerIndex * 3}s` }}
+          style={{ animationDuration: layer.duration, animationDelay: `${-layerIndex * 3}s`, pointerEvents: 'none' }}
           fill="#f7f4e8"
           // A gentle brightening of the snowfall celebrates the finale (PHASE-6 polish).
           opacity={lightsOn ? Math.min(1, layer.opacity + 0.22) : layer.opacity}

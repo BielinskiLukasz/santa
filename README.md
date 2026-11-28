@@ -92,6 +92,20 @@ const state = store.hasSavedState()
 
 Stan zwracany przez magazyn pozostaje jawny w pamięci aktywnej sesji. Przyszły interfejs musi natychmiast usuwać wynik z ekranu i wywoływać `COMPLETE_REVEAL` po zamknięciu lub utracie fokusu; obsługa zdarzeń interfejsu należy do fazy 5. Jednoczesne korzystanie z wielu kart nie jest wspierane; magazyn wykrywa zmianę zapisu, ale `localStorage` nie zapewnia transakcji między kartami.
 
+## Tryby dostawy
+
+Jeden build (`npm run build`) tworzy samodzielny plik `dist/index.html` z osadzonym kodem, stylami i czcionkami — aplikacja nie wykonuje żadnych zapytań sieciowych (pilnuje tego test `tests/e2e/offline.spec.ts`). Ten sam plik działa w trzech trybach:
+
+| Tryb | Jak | Uwagi |
+|---|---|---|
+| **GitHub Pages (zalecany)** | Workflow `Deploy Pages` publikuje `dist/` | `https` — pełne WebCrypto i trwały `localStorage`. |
+| **Lokalnie** | `npm run dev` albo `npm run preview` po buildzie | `localhost` jest kontekstem bezpiecznym; dobre do prób przed wydarzeniem. |
+| **Plik offline** | Otwórz `dist/index.html` z dysku/pendrive'a | Działa bez sieci (zweryfikowane w Chrome i Firefox), ale trwałość danych zależy od przeglądarki: Firefox izoluje zapis dla plików, tryb prywatny kasuje dane po zamknięciu, a czyszczenie danych przeglądarki usuwa zapis. Przed wydarzeniem z pliku zrób eksport kopii. |
+
+Zalecany jest tryb Pages albo `localhost`. Na `file://` aplikacja działa, lecz zapis traktuj jako mniej pewny i zawsze miej świeżą kopię zapasową (strefa admina → „Pobierz kopię").
+
+Wersja wydania: **1.0.0**. Po wypchnięciu zmian do repozytorium oznacz sprawdzony commit tagiem `v1.0.0`.
+
 ## GitHub Pages
 
 1. Wypchnij zmiany do repozytorium i uruchom workflow `CI`.
